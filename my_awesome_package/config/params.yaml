@@ -1,0 +1,15 @@
+hik_camera_node:
+  ros__parameters:
+    # 连接参数 - 选择其中一种方式连接相机
+    camera_ip: "192.168.1.100"  # 通过IP地址连接
+    # camera_serial: "123456789"  # 通过序列号连接
+    camera_name: "hik_camera"
+    camera_info_url: ""  # 相机标定文件URL
+    auto_reconnect: true
+    reconnect_interval: 5.0
+    
+    # 相机采集参数
+    exposure_time: 10000.0  # 曝光时间(微秒)
+    gain: 0.0              # 增益
+    frame_rate: 30.0       # 帧率(Hz)
+    pixel_format: "Mono8"  # 像素格式: Mono8, RGB8, BGR8
